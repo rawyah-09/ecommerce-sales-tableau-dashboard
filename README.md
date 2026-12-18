@@ -5,19 +5,7 @@ who, what, and where customers buy. Final project for the Data
 Visualization course, Data Science Department, Umm Al-Qura University.
 
 ![Dashboard](images/dashboard.png)
-## Screenshots
 
-### Month-Wise Revenue
-![Month-Wise Revenue](images/Renvenue%20per%20month.png)
-
-### Age-Wise Sales
-![Age-Wise Sales](images/Total%20Sales%20by%20Age.png)
-
-### Gender-Wise Sales
-![Gender-Wise Sales](images/revenue%20per%20category%20per%20gender.png)
-
-### Revenue per State
-![Revenue per State](images/get%20revenue%20per%20state.png)
 ## Dataset
 E-commerce orders dataset from Kaggle ([link](https://www.kaggle.com/datasets/nhiyen/sales-data-fy-2020-2021)):
 286,392 records and 36 columns, October 2020 to September 2021.
