@@ -41,8 +41,8 @@ actions on age group, region, and state.
 - images/ : dashboard screenshots
 
 ## Team
-Manar Alsubhi · Deema Almohamad · Rawiyah Alasmari
-Supervised by Dr. Donia Badawood. All parts were completed together.
+Manar Alsubhi · Deema Almohamad · Rawyah Alasmari
 
+Supervised by Dr. Donia Badawood. All parts were completed together.
 ## Tools
 Tableau
